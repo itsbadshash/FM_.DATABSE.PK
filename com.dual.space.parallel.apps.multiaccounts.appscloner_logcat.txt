@@ -1,0 +1,754 @@
+--------- beginning of main
+07-29 00:11:34.658 13385 15862 W System  : ClassLoader referenced unknown path: 
+07-29 00:11:34.675 13385 15862 W unts.appscloner: ClassLoaderContext classpath element checksum mismatch. expected=3816723317, found=1483202132 (DLC[];PCL[base.apk*3816723317]{PCL[/system/framework/org.apache.http.legacy.jar*1402631008]#PCL[/system/framework/com.android.media.remotedisplay.jar*2482779587]#PCL[/system/framework/com.android.location.provider.jar*825940897]#PCL[/system/framework/org.apache.http.legacy.jar*1402631008]} | DLC[];PCL[/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/base.apk*1483202132])
+07-29 00:11:34.675 15907 15907 I ppscloner:black: Using CollectorTypeCC GC.
+07-29 00:11:34.678 15907 15907 E ppscloner:black: Not starting debugger since process cannot load the jdwp agent.
+07-29 00:11:34.779 15907 15907 W ppscloner:black: Failed to find entry 'classes.dex': Entry not found
+07-29 00:11:34.779 15907 15907 W ppscloner:black: Failed to find entry 'classes.dex': Entry not found
+07-29 00:11:34.783 13385 15927 E unts.appscloner: No package ID 6a found for resource ID 0x6a0b000f.
+07-29 00:11:34.786 13385 15927 I FA      : App measurement initialized, version: 129011
+07-29 00:11:34.786 13385 15927 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+07-29 00:11:34.786 13385 15927 I FA      : To enable faster debug mode event logging run:
+07-29 00:11:34.786 13385 15927 I FA      :   adb shell setprop debug.firebase.analytics.app com.dual.space.parallel.apps.multiaccounts.appscloner
+07-29 00:11:34.790 15907 15907 V GraphicsEnvironment: Currently set values for:
+07-29 00:11:34.790 15907 15907 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+07-29 00:11:34.790 15907 15907 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+07-29 00:11:34.792 15907 15907 V GraphicsEnvironment: ANGLE GameManagerService for com.dual.space.parallel.apps.multiaccounts.appscloner: false
+07-29 00:11:34.792 15907 15907 V GraphicsEnvironment: com.dual.space.parallel.apps.multiaccounts.appscloner is not listed in per-application setting
+07-29 00:11:34.792 15907 15907 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+07-29 00:11:34.795 15907 15907 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: Failed to hook bindService: 
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: java.lang.IllegalArgumentException: top.niunaijun.blackbox.fake.frameworks.BActivityManager is not an interface
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.Proxy$ProxyClassFactory.apply(Proxy.java:635)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.Proxy$ProxyClassFactory.apply(Proxy.java:602)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.WeakCache$Factory.get(WeakCache.java:230)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.WeakCache.get(WeakCache.java:127)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.Proxy.getProxyClass0(Proxy.java:438)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.Proxy.newProxyInstance(Proxy.java:873)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at top.niunaijun.blackbox.BlackBoxCore.hookBindService(BlackBoxCore.java:224)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at top.niunaijun.blackbox.BlackBoxCore.doAttachBaseContext(BlackBoxCore.java:135)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at com.dual.space.view.main.BlackBoxLoader.attachBaseContext(BlackBoxLoader.kt:100)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at com.dual.space.app.AppManager.doAttachBaseContext(AppManager.kt:29)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at com.dual.space.app.MyApplication.attachBaseContext(MyApplication.kt:63)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.Application.attach(Application.java:348)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.Instrumentation.newApplication(Instrumentation.java:1292)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1474)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1407)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:7254)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2345)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.os.Looper.loopOnce(Looper.java:243)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.os.Looper.loop(Looper.java:338)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at android.app.ActivityThread.main(ActivityThread.java:8506)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at java.lang.reflect.Method.invoke(Native Method)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:602)
+07-29 00:11:34.799 15907 15907 E BlackBoxCore: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1064)
+07-29 00:11:34.811 13385 15927 I FA      : Tag Manager is not found and thus will not be used
+07-29 00:11:34.821 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@734d9e9
+07-29 00:11:34.822 15907 15907 D HookManager: hook error: top.niunaijun.blackbox.fake.service.ISystemUpdateProxy@734d9e9
+07-29 00:11:34.822 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.libcore.OsStub@62e559c
+07-29 00:11:34.823 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAccountManagerProxy@9e4dd21
+07-29 00:11:34.824 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAccessibilityManagerProxy@4258fd2
+07-29 00:11:34.826 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IUserManagerProxy@d844815
+07-29 00:11:34.827 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IGraphicsStatsProxy@6aaabf6
+07-29 00:11:34.828 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.ILauncherAppsProxy@c68c093
+07-29 00:11:34.830 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPowerManagerProxy@63cd1fc
+07-29 00:11:34.831 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityManagerProxy@8b38001
+07-29 00:11:34.833 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAppOpsManagerProxy@10655df
+07-29 00:11:34.835 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.INotificationManagerProxy@63f21d7
+07-29 00:11:34.836 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IStorageManagerProxy@47bf8e2
+07-29 00:11:34.837 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDevicePolicyManagerProxy@95674cf
+07-29 00:11:34.841 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDisplayManagerProxy@34da448
+07-29 00:11:34.841 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityClientProxy@662b460
+07-29 00:11:34.843 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.delegate.AppInstrumentation@af7651
+07-29 00:11:34.843 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IVpnManagerProxy@1a4268d
+07-29 00:11:34.847 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IDeviceIdentifiersPolicyProxy@a4c6e8e
+07-29 00:11:34.849 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IShortcutManagerProxy@246decb
+07-29 00:11:34.850 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWifiManagerProxy@de1c554
+07-29 00:11:34.855 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.ILocationManagerProxy@1ca3bf9
+07-29 00:11:34.858 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IMediaRouterServiceProxy@651e94a
+07-29 00:11:34.859 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IActivityTaskManagerProxy@e55fd97
+07-29 00:11:34.860 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@275088f
+07-29 00:11:34.862 15907 15907 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IContextHubServiceProxy@275088f
+07-29 00:11:34.862 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWindowManagerProxy@3df38fa
+07-29 00:11:34.863 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IVibratorServiceProxy@b448ddd
+07-29 00:11:34.864 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IJobServiceProxy@be38c9e
+07-29 00:11:34.865 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPermissionManagerProxy@bcd889b
+07-29 00:11:34.865 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPackageManagerProxy@f6a7013
+07-29 00:11:34.867 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAppWidgetManagerProxy@da594e
+07-29 00:11:34.868 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.HCallbackProxy@eddce8b
+07-29 00:11:34.869 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IMediaSessionManagerProxy@dd8c867
+07-29 00:11:34.870 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.context.ContentServiceStub@8764f80
+07-29 00:11:34.871 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.INetworkManagementServiceProxy@7b78875
+07-29 00:11:34.871 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.ITelephonyManagerProxy@b5c02d6
+07-29 00:11:34.876 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IStorageStatsManagerProxy@df973f3
+07-29 00:11:34.877 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IFingerprintManagerProxy@78a8fdc
+07-29 00:11:34.877 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@dfc78e5
+07-29 00:11:34.878 15907 15907 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IPersistentDataBlockServiceProxy@dfc78e5
+07-29 00:11:34.878 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.ITelephonyRegistryProxy@b1ecdc8
+07-29 00:11:34.879 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAlarmManagerProxy@a9df9d
+07-29 00:11:34.879 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IAutofillManagerProxy@dc6075e
+07-29 00:11:34.880 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IPhoneSubInfoProxy@a566555
+07-29 00:11:34.881 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.context.RestrictionsManagerStub@30538f8
+07-29 00:11:34.881 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IConnectivityManagerProxy@9e6ea0d
+07-29 00:11:34.883 15907 15907 D HookManager: hook: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@cb1040e
+07-29 00:11:34.884 15907 15907 D HookManager: hook error: top.niunaijun.blackbox.fake.service.IWifiScannerProxy@cb1040e
+07-29 00:11:34.885 15907 15907 D os.SingleLiceFactory: using android.app.IActivityThreadLice$DefaultImpl@bc823d8 instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from android.app.IActivityThreadLice
+--------- beginning of system
+07-29 00:11:34.978 15907 15907 D TranClassInfo: instance successfully. com.transsion.hubcore.util.TranAtomFileImpl@3590141 from com.transsion.hubcore.util.ITranAtomFile
+07-29 00:11:34.978 15907 15907 W System  : ClassLoader referenced unknown path: /system/framework/xmlprotect.jar
+07-29 00:11:34.979 15907 15907 W TranClassInfo: instance failed. com.transsion.storage.xmlprotect.TranXmlProtectVerifyComponentImpl from com.transsion.hubcore.fileprotect.ITranXmlProtectVerifyComponent
+07-29 00:11:34.979 15907 15907 W TranClassInfo: java.lang.ClassNotFoundException: com.transsion.storage.xmlprotect.TranXmlProtectVerifyComponentImpl
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at java.lang.Class.classForName(Native Method)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at java.lang.Class.forName(Class.java:597)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at com.transsion.hubcore.utils.TranClassInfo.getImpl(TranClassInfo.java:124)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at com.transsion.hubcore.fileprotect.ITranXmlProtectVerifyComponent.Instance(ITranXmlProtectVerifyComponent.java:18)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at com.transsion.hubcore.util.TranAtomFileImpl.verifyFileBeforeFinishWrite(TranAtomFileImpl.java:11)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.util.AtomicFile.finishWrite(AtomicFile.java:193)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.pm.BPackageSettings.save(BPackageSettings.java:102)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.pm.Settings.updatePackageLP(Settings.java:202)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.pm.Settings.scanPackage(Settings.java:174)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.pm.Settings.scanPackage(Settings.java:167)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.pm.BPackageManagerService.systemReady(BPackageManagerService.java:808)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.BlackBoxSystem.startup(BlackBoxSystem.java:74)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.SystemCallProvider.initSystem(SystemCallProvider.java:24)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at top.niunaijun.blackbox.core.system.SystemCallProvider.onCreate(SystemCallProvider.java:20)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2653)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2623)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.app.ActivityThread.installProvider(ActivityThread.java:8085)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:7588)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:7281)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2345)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.os.Looper.loopOnce(Looper.java:243)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.os.Looper.loop(Looper.java:338)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at android.app.ActivityThread.main(ActivityThread.java:8506)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at java.lang.reflect.Method.invoke(Native Method)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:602)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1064)
+07-29 00:11:34.979 15907 15907 W TranClassInfo: Caused by: java.lang.ClassNotFoundException: com.transsion.storage.xmlprotect.TranXmlProtectVerifyComponentImpl
+07-29 00:11:34.979 15907 15907 W TranClassInfo: 	... 28 more
+07-29 00:11:34.979 15907 15907 D TranClassInfo: using com.transsion.hubcore.fileprotect.ITranXmlProtectVerifyComponent$1@e9ac6d4 instead of [com.transsion.storage.xmlprotect.TranXmlProtectVerifyComponentImpl] from com.transsion.hubcore.fileprotect.ITranXmlProtectVerifyComponent
+07-29 00:11:34.979 15907 15907 D Settings: loaded Package: com.whatsapp
+07-29 00:11:34.982 15907 15907 D BroadcastManager: register: com.whatsapp, size: 55
+07-29 00:11:34.983 15907 15907 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10240; state: ENABLED
+07-29 00:11:35.017 15907 15907 D ActivityThread: Loading provider com.dual.space.parallel.apps.multiaccounts.appscloner.blackbox.SystemCallProvider: top.niunaijun.blackbox.core.system.SystemCallProvider
+07-29 00:11:35.017 15907 15907 D SystemCallProvider: call: VM, Bundle[{_B_|_server_name_=package_manager}]
+07-29 00:11:35.017 15907 15907 D BlackBoxCore: getService: package_manager, top.niunaijun.blackbox.core.system.pm.BPackageManagerService@dc28277
+07-29 00:11:35.023 15907 15925 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+07-29 00:11:35.023 13385 13385 D BlackBoxCore: getService: activity_manager, android.os.BinderProxy@be31f93
+07-29 00:11:35.024 15907 15924 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=76]
+07-29 00:11:35.024 13385 13385 D BlackBoxCore: getService: job_manager, android.os.BinderProxy@2056bd0
+07-29 00:11:35.024 15907 15936 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+07-29 00:11:35.024 13385 13385 D BlackBoxCore: getService: package_manager, android.os.BinderProxy@60877c9
+07-29 00:11:35.024 15907 15924 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+07-29 00:11:35.025 13385 13385 D BlackBoxCore: getService: storage_manager, android.os.BinderProxy@4906ece
+07-29 00:11:35.025 15907 15925 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=80]
+07-29 00:11:35.025 13385 13385 D BlackBoxCore: getService: user_manager, android.os.BinderProxy@49621ef
+07-29 00:11:35.025 15907 15936 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+07-29 00:11:35.026 13385 13385 D BlackBoxCore: getService: xposed_manager, android.os.BinderProxy@1d74fc
+07-29 00:11:35.026 15907 15907 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10240; state: ENABLED
+07-29 00:11:35.026 15907 15938 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=84]
+07-29 00:11:35.026 15907 15907 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+07-29 00:11:35.026 13385 13385 D BlackBoxCore: getService: account_manager, android.os.BinderProxy@d17c785
+07-29 00:11:35.026 15907 15936 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=88]
+07-29 00:11:35.026 13385 13385 D BlackBoxCore: getService: location_manager, android.os.BinderProxy@7c8a9da
+07-29 00:11:35.026 15907 15938 D SystemCallProvider: call: VM, Bundle[mParcelledData.dataSize=96]
+07-29 00:11:35.027 15907 15907 I FirebaseCrashlytics: Initializing Firebase Crashlytics 18.2.12 for com.dual.space.parallel.apps.multiaccounts.appscloner
+07-29 00:11:35.027 13385 13385 D BlackBoxCore: getService: notification_manager, android.os.BinderProxy@cccee0b
+07-29 00:11:35.027 15907 15907 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10240; state: ENABLED
+07-29 00:11:35.034 13385 15951 D libMEOW : meow new tls: 0xb40000786b60e0d0
+07-29 00:11:35.035 13385 15951 D libMEOW : meow reload base cfg path: na
+07-29 00:11:35.035 13385 15951 D libMEOW : meow reload overlay cfg path: na
+07-29 00:11:35.035 13385 15951 W QT      : qt_process_init() called
+07-29 00:11:35.035 13385 15951 W QT      : Support!!
+07-29 00:11:35.035 13385 13385 D ActivityThread: ++ activityComponent:com.dual.space.parallel.apps.multiaccounts.appscloner/com.dual.space.view.main.SplashActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+07-29 00:11:35.036 13385 15951 I libMEOW_gift: open /data/performance/gift/arc.ini
+07-29 00:11:35.036 13385 15951 D libMEOW : applied 1 plugins for [com.dual.space.parallel.apps.multiaccounts.appscloner]:
+07-29 00:11:35.036 13385 15951 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000794b550820
+07-29 00:11:35.036 13385 15951 D libMEOW : rebuild call chain: 0xb40000786b63e100
+07-29 00:11:35.037 13385 15951 D libMEOW : meow delete tls: 0xb40000786b60e0d0
+07-29 00:11:35.039 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.app.TranActivityImpl@d7fe373 from com.transsion.hubcore.app.ITranActivity
+07-29 00:11:35.040 13385 13385 I TranVersion: TranVersion static initializer: default = 34.3.1.1
+07-29 00:11:35.040 13385 13385 I TranVersion:  debug = false, debug_version = 34.3.1.1
+07-29 00:11:35.040 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.spdopts.magellan.implement.TranMagellanActivityComponentImpl@4b31230 from com.transsion.hubcore.magellan.ITranMagellanActivityComponent
+07-29 00:11:35.040 13385 13385 W System  : ClassLoader referenced unknown path: /system_ext/framework/multidisplay.jar
+07-29 00:11:35.041 13385 13385 W TranClassInfo: instance failed. com.transsion.display.multidisplay.core.MultiDisplayCoreComponentImpl from com.transsion.hubcore.multidisplay.ITranMultiDisplayCoreComponent
+07-29 00:11:35.041 13385 13385 W TranClassInfo: java.lang.ClassNotFoundException: com.transsion.display.multidisplay.core.MultiDisplayCoreComponentImpl
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at java.lang.Class.classForName(Native Method)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at java.lang.Class.forName(Class.java:597)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at com.transsion.hubcore.utils.TranClassInfo.getImpl(TranClassInfo.java:124)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at com.transsion.hubcore.multidisplay.ITranMultiDisplayCoreComponent.Instance(ITranMultiDisplayCoreComponent.java:32)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at com.transsion.hubcore.app.TranActivityImpl.attach(TranActivityImpl.java:44)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.Activity.attach(Activity.java:8562)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3885)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4079)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:114)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:139)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:96)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2552)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.os.Looper.loopOnce(Looper.java:243)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.os.Looper.loop(Looper.java:338)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at android.app.ActivityThread.main(ActivityThread.java:8506)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at java.lang.reflect.Method.invoke(Native Method)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:602)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1064)
+07-29 00:11:35.041 13385 13385 W TranClassInfo: Caused by: java.lang.ClassNotFoundException: com.transsion.display.multidisplay.core.MultiDisplayCoreComponentImpl
+07-29 00:11:35.041 13385 13385 W TranClassInfo: 	... 19 more
+07-29 00:11:35.041 13385 13385 D TranClassInfo: using com.transsion.hubcore.multidisplay.ITranMultiDisplayCoreComponent$1@c6b43cf instead of [com.transsion.display.multidisplay.core.MultiDisplayCoreComponentImpl] from com.transsion.hubcore.multidisplay.ITranMultiDisplayCoreComponent
+07-29 00:11:35.048 15907 15949 W ppscloner:black: ClassLoaderContext classpath size mismatch. expected=1, found=0 (DLC[];PCL[base.apk*3816723317]{PCL[/system/framework/org.apache.http.legacy.jar*1402631008]#PCL[/system/framework/com.android.media.remotedisplay.jar*2482779587]#PCL[/system/framework/com.android.location.provider.jar*825940897]#PCL[/system/framework/org.apache.http.legacy.jar*1402631008]} | DLC[];PCL[])
+07-29 00:11:35.050 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranViewImpl@5a31992 from com.transsion.hubcore.view.ITranView
+07-29 00:11:35.052 15907 15957 D TranClassInfo: instance successfully. com.transsion.hubcore.database.sqlite.TranSQLiteDatabaseImpl@b1ffd6d from com.transsion.hubcore.database.sqlite.ITranSQLiteDatabase
+07-29 00:11:35.053 15907 15957 D TranClassInfo: instance successfully. com.transsion.hubcore.spdopts.others.implement.TranSQLiteDatabaseComponentImpl@b244da2 from com.transsion.hubcore.spdcomponent.ITranSQLiteDatabaseComponent
+07-29 00:11:35.053 15907 15949 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:86 and remote module com.google.android.gms.measurement.dynamite:151
+07-29 00:11:35.053 15907 15949 I DynamiteModule: Selected remote version of com.google.android.gms.measurement.dynamite, version >= 151
+07-29 00:11:35.053 15907 15949 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+07-29 00:11:35.054 13385 13385 D os.SingleLice: instance successfully. com.transsion.dragdrop.v1.DragDropLice@1288f63 from com.transsion.dragdrop.DragDropLiceFactory
+07-29 00:11:35.054 13385 13385 D os.SingleLiceFactory: instance successfully. com.transsion.dragdrop.v1.DragDropLice@1288f63 from android.view.IViewLice
+07-29 00:11:35.054 13385 13385 D os.LiceInfo: instance successfully. com.transsion.view.ViewLice@3876760 from android.view.IViewLice
+07-29 00:11:35.054 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.spdopts.magellan.implement.TranMagellanViewComponentImpl@6667419 from com.transsion.hubcore.magellan.ITranMagellanViewComponent
+07-29 00:11:35.058 13385 13385 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10240; state: ENABLED
+07-29 00:11:35.063 15907 15949 W System  : ClassLoader referenced unknown path: 
+07-29 00:11:35.063 15907 15949 D nativeloader: Configuring clns-5 for other apk . target_sdk_version=36, uses_libraries=, library_path=/data/app/~~vXuSqv4jfR9f3166nHEpRg==/com.google.android.gms-XN6Wb9ihBodSTksefViWTw==/lib/arm64:/data/app/~~vXuSqv4jfR9f3166nHEpRg==/com.google.android.gms-XN6Wb9ihBodSTksefViWTw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+07-29 00:11:35.067 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.internal.TranInternalViewImpl@55a852 from com.transsion.hubcore.internal.ITranInternalView
+07-29 00:11:35.068 13385 13385 D os.SingleLice: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@f2dd723 from com.transsion.whitenavigation.WhiteNavigationLiceFactory
+07-29 00:11:35.068 13385 13385 D os.SingleLiceFactory: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@f2dd723 from com.android.internal.IInternalViewLice
+07-29 00:11:35.068 13385 13385 D os.SingleLice: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@6237420 from com.transsion.screenshothelper.ScreenShotHelperImplLiceFactory
+07-29 00:11:35.068 13385 13385 D os.SingleLiceFactory: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@6237420 from com.android.internal.IInternalViewLice
+07-29 00:11:35.068 13385 13385 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@b3a61d9 instead of com.transsion.flamboyant.FlamboyantLiceFactory  from com.android.internal.IInternalViewLice
+07-29 00:11:35.068 13385 13385 D os.LiceInfo: instance successfully. com.transsion.internal.InternalViewLice@881f79e from com.android.internal.IInternalViewLice
+07-29 00:11:35.069 15907 15949 W ppscloner:black: ClassLoaderContext classpath element checksum mismatch. expected=3816723317, found=1483202132 (DLC[];PCL[base.apk*3816723317]{PCL[/system/framework/org.apache.http.legacy.jar*1402631008]#PCL[/system/framework/com.android.media.remotedisplay.jar*2482779587]#PCL[/system/framework/com.android.location.provider.jar*825940897]#PCL[/system/framework/org.apache.http.legacy.jar*1402631008]} | DLC[];PCL[/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/base.apk*1483202132])
+07-29 00:11:35.072 13385 13385 D TAG_1   : setup_billing_client: nullnull
+07-29 00:11:35.077 13385 13385 I PlayCore: UID: [10240]  PID: [13385] AppUpdateService : requestUpdateInfo(com.dual.space.parallel.apps.multiaccounts.appscloner)
+07-29 00:11:35.078 13385 15969 I PlayCore: UID: [10240]  PID: [13385] AppUpdateService : Initiate binding to the service.
+07-29 00:11:35.102 13385 13385 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:250505301
+07-29 00:11:35.102 13385 13385 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 250505301
+07-29 00:11:35.109 13385 13385 W unts.appscloner: ClassLoaderContext classpath element checksum mismatch. expected=3816723317, found=1483202132 (DLC[];PCL[base.apk*3816723317]{PCL[/system/framework/org.apache.http.legacy.jar*1402631008]#PCL[/system/framework/com.android.media.remotedisplay.jar*2482779587]#PCL[/system/framework/com.android.location.provider.jar*825940897]#PCL[/system/framework/org.apache.http.legacy.jar*1402631008]} | DLC[];PCL[/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/base.apk*1483202132])
+07-29 00:11:35.113 15907 15973 E ppscloner:black: No package ID 6a found for resource ID 0x6a0b000f.
+07-29 00:11:35.114 15907 15973 I FA      : App measurement initialized, version: 129011
+07-29 00:11:35.114 15907 15973 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+07-29 00:11:35.114 15907 15973 I FA      : To enable faster debug mode event logging run:
+07-29 00:11:35.114 15907 15973 I FA      :   adb shell setprop debug.firebase.analytics.app com.dual.space.parallel.apps.multiaccounts.appscloner
+07-29 00:11:35.121 13385 13385 D DynamitePackage: Instantiated singleton DynamitePackage.
+07-29 00:11:35.121 13385 13385 D DynamitePackage: Instantiating com.google.android.gms.ads.ChimeraMobileAdsSettingManagerCreatorImpl
+07-29 00:11:35.167 13385 15994 D CompatibilityChangeReporter: Compat change id reported: 288912692; UID 10240; state: DISABLED
+07-29 00:11:35.172 13385 13385 I WebViewFactory: Loading com.google.android.webview version 138.0.7204.157 (code 720415733)
+07-29 00:11:35.174 13385 13385 W unts.appscloner: Failed to find entry 'classes.dex': Entry not found
+07-29 00:11:35.175 13385 13385 D nativeloader: Configuring clns-10 for other apk /data/app/~~X20_MIicSM1d8Kj9xSbioQ==/com.google.android.trichromelibrary_720415733-dzMNstnnYt33y4JoS4aTDQ==/base.apk. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/lib/arm64:/data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/base.apk!/lib/arm64-v8a:/data/app/~~X20_MIicSM1d8Kj9xSbioQ==/com.google.android.trichromelibrary_720415733-dzMNstnnYt33y4JoS4aTDQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+07-29 00:11:35.175 13385 13385 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareapusys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuwarehmp.mtk.so:libmcv_runtime_usdk.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmdl_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpu_runtime_25.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpu_config.mtk.so:libteeservice_client.trustonic.so
+07-29 00:11:35.178 13385 13385 D nativeloader: Configuring clns-11 for other apk /data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/lib/arm64:/data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/base.apk!/lib/arm64-v8a:/data/app/~~X20_MIicSM1d8Kj9xSbioQ==/com.google.android.trichromelibrary_720415733-dzMNstnnYt33y4JoS4aTDQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+07-29 00:11:35.214 13385 13385 I cr_WVCFactoryProvider: version=138.0.7204.157 (720415733) minSdkVersion=29 isBundle=true multiprocess=true packageId=127
+07-29 00:11:35.218 13385 13385 D nativeloader: Load /data/app/~~X20_MIicSM1d8Kj9xSbioQ==/com.google.android.trichromelibrary_720415733-dzMNstnnYt33y4JoS4aTDQ==/base.apk!/lib/arm64-v8a/libmonochrome_64.so using class loader ns clns-11 (caller=/data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/base.apk): ok
+07-29 00:11:35.220 13385 13385 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-11 (caller=/data/app/~~H4DDUSC0F4BkJw0JLVA3fQ==/com.google.android.webview-hRegQH5k2VimUuB7_ft2wQ==/base.apk): ok
+07-29 00:11:35.239 13385 13385 I cr_LibraryLoader: Successfully loaded native library
+07-29 00:11:35.242 13385 13385 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms, 0 samples were dropped.
+07-29 00:11:35.245 13385 13385 I cr_CombinedPProvider: #registerProvider() provider:WV.d9@d2fc17a isPolicyCacheEnabled:false policyProvidersSize:0
+07-29 00:11:35.264 13385 13385 I cr_PolicyProvider: #setManagerAndSource() 0
+07-29 00:11:35.328 13385 13385 I cr_CombinedPProvider: #linkNativeInternal() 1
+07-29 00:11:35.330 13385 13385 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+07-29 00:11:35.330 13385 13385 I cr_PolicyProvider: #notifySettingsAvailable() 0
+07-29 00:11:35.330 13385 13385 I cr_CombinedPProvider: #onSettingsAvailable() 0
+07-29 00:11:35.330 13385 13385 I cr_CombinedPProvider: #flushPolicies()
+07-29 00:11:35.385 13385 13385 W chromium: [WARNING:android_webview/browser/network_service/net_helpers.cc:143] HTTP Cache size is: 20971520
+07-29 00:11:35.483 13385 13385 D CompatibilityChangeReporter: Compat change id reported: 214741472; UID 10240; state: ENABLED
+07-29 00:11:35.500 13385 13385 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10240; state: ENABLED
+07-29 00:11:35.545 13385 13385 D MbrainDebugManagerImpl: getService failed
+07-29 00:11:35.628 13385 15849 D ActivityThreadLice: received OSMessage 110001
+07-29 00:11:35.628 13385 15849 D ActivityThreadLice: send OSMessage 110001 to [-1]
+07-29 00:11:35.630 13385 15849 D OSServiceManager: update local os service os.activity from null to android.os.BinderProxy@9ad6845
+07-29 00:11:35.672 13385 13385 I M-ProMotion: M-ProMotion is disabled
+07-29 00:11:35.679 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranWindowManagerGlobalImpl@41da1ee from com.transsion.hubcore.view.ITranWindowManagerGlobal
+07-29 00:11:35.681 13385 13385 W libc    : Access denied finding property "ro.vendor.tgpa_resolution_tuner"
+07-29 00:11:35.684 13385 13385 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10240; state: DISABLED
+07-29 00:11:35.695 13385 16091 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+07-29 00:11:35.695 13385 13385 W libc    : Access denied finding property "ro.vendor.scaler_version"
+07-29 00:11:35.695 13385 16091 I PowerHalWrapper: PowerHalWrapper.getInstance 
+07-29 00:11:35.700 13385 13385 W libc    : Access denied finding property "ro.vendor.scaler_version"
+07-29 00:11:35.706 13385 15870 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10240; state: ENABLED
+07-29 00:11:35.706 13385 15870 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10240; state: ENABLED
+07-29 00:11:35.711 13385 13385 D VRI[SplashActivity]: hardware acceleration = true, forceHwAccelerated = false
+07-29 00:11:35.711 13385 13385 D ViewRootImpl: setView appearance:0 com.dual.space.parallel.apps.multiaccounts.appscloner/com.dual.space.view.main.SplashActivity
+07-29 00:11:35.719 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranWindowLayoutImpl@c3c986f from com.transsion.hubcore.view.ITranWindowLayout
+07-29 00:11:35.720 13385 13385 D libMEOW : meow new tls: 0xb40000786b66e130
+07-29 00:11:35.720 13385 13385 D libMEOW : applied 1 plugins for [com.dual.space.parallel.apps.multiaccounts.appscloner]:
+07-29 00:11:35.720 13385 13385 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000794b550820
+07-29 00:11:35.720 13385 13385 D libMEOW : rebuild call chain: 0xb40000786b64e110
+07-29 00:11:35.721 13385 13385 D InputTransport: Create ARC handle: 0xb4000079fb5df270
+07-29 00:11:35.722 13385 13385 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+07-29 00:11:35.722 13385 13385 D InputTransport: Input log is disabled in InputChannel.
+07-29 00:11:35.728 13385 16098 I CameraManagerGlobal: Connecting to camera service
+07-29 00:11:35.730 13385 13385 D LicenseClient: Connected to the licensing service.
+07-29 00:11:35.732 13385 13385 I PlayCore: UID: [10240]  PID: [13385] AppUpdateService : ServiceConnectionImpl.onServiceConnected(ComponentInfo{com.android.vending/com.google.android.finsky.installservice.DevTriggeredUpdateService})
+07-29 00:11:35.734 13385 16100 D LicenseClient: Sending request to licensing service...
+07-29 00:11:35.734 13385 15969 I PlayCore: UID: [10240]  PID: [13385] AppUpdateService : linkToDeath
+07-29 00:11:35.744 13385 16098 D TranClassInfo: instance successfully. com.transsion.camera.camadapter.Implement.TranCamAdapterComponentImpl@a7af2b2 from com.transsion.hubcore.camadapter.ITranCamAdapterComponent
+07-29 00:11:35.744 13385 16098 D TranClassInfo: instance successfully. com.transsion.hubcore.hardware.camera2.TranCameraManagerImpl@3f7c203 from com.transsion.hubcore.hardware.camera2.ITranCameraManager
+07-29 00:11:35.745 13385 16098 D TranCamManagerExt: ignore id:2
+07-29 00:11:35.745 13385 16098 D TranCamManagerExt: ignore id:3
+07-29 00:11:35.747 13385 15915 D TranCamManagerExt: id:2 ignore...
+07-29 00:11:35.748 13385 15915 D TranCamManagerExt: id:3 ignore...
+07-29 00:11:35.780 13385 16044 W cr_media: BLUETOOTH_CONNECT permission is missing.
+07-29 00:11:35.781 13385 16044 W cr_media: getBluetoothAdapter() requires BLUETOOTH permission
+07-29 00:11:35.781 13385 16044 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+07-29 00:11:35.782 13385 16110 D libMEOW : meow new tls: 0xb40000786b65e120
+07-29 00:11:35.782 13385 16110 D libMEOW : applied 1 plugins for [com.dual.space.parallel.apps.multiaccounts.appscloner]:
+07-29 00:11:35.782 13385 16110 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000794b550820
+07-29 00:11:35.783 13385 16110 D libMEOW : rebuild call chain: 0xb40000786b69e160
+07-29 00:11:35.796 13385 16100 D LicenseClient: Request to licensing service sent.
+07-29 00:11:35.803 13385 15915 I LicenseClient: License check succeeded.
+07-29 00:11:35.821 13385 16110 D vulkan  : searching for layers in '/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/lib/arm64'
+07-29 00:11:35.822 13385 16110 D vulkan  : searching for layers in '/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/base.apk!/lib/arm64-v8a'
+07-29 00:11:35.823 13385 16110 D vulkan  : searching for layers in '/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/split_config.arm64_v8a.apk!/lib/arm64-v8a'
+07-29 00:11:35.827 13385 16110 D vulkan  : searching for layers in '/data/app/~~-ObvXUyP8-Di3h6DCWljJg==/com.dual.space.parallel.apps.multiaccounts.appscloner-k9WzFnId1Zu8GVjmQQCWBA==/split_config.xxhdpi.apk!/lib/arm64-v8a'
+07-29 00:11:35.827 13385 16110 W libc    : Access denied finding property "vendor.debug.forcibly_enable_mtk_ray_tracing"
+07-29 00:11:35.940 13385 16056 E adservices: Failed to bind to measurement service: com.android.adservices.shared.common.exception.ServiceUnavailableException: Service is not available.
+07-29 00:11:35.970 13385 13385 D app_purchased: not_purchase_app_MyApplication
+07-29 00:11:36.110 13385 16055 W AudioCapabilities: Unsupported mime audio/x-adpcm-dvi-ima
+07-29 00:11:36.110 13385 16055 W AudioCapabilities: Unsupported mime audio/x-adpcm-dvi-ima
+07-29 00:11:36.110 13385 16055 W AudioCapabilities: Unsupported mime audio/x-adpcm-ms
+07-29 00:11:36.110 13385 16055 W AudioCapabilities: Unsupported mime audio/x-adpcm-ms
+07-29 00:11:36.110 13385 16055 W AudioCapabilities: Unsupported mime audio/alac
+07-29 00:11:36.111 13385 16055 W AudioCapabilities: Unsupported mime audio/alac
+07-29 00:11:36.111 13385 16055 W AudioCapabilities: Unsupported mime audio/ape
+07-29 00:11:36.111 13385 16055 W AudioCapabilities: Unsupported mime audio/ape
+07-29 00:11:36.117 13385 16055 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+07-29 00:11:36.119 13385 16055 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+07-29 00:11:36.120 13385 16055 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+07-29 00:11:36.121 13385 16055 W VideoCapabilities: Unsupported mime image/vnd.android.heic
+07-29 00:11:36.125 13385 16055 W VideoCapabilities: Unrecognized profile/level 32768/256 for video/mp4v-es
+07-29 00:11:36.126 13385 16055 W VideoCapabilities: Unrecognized profile/level 32768/256 for video/mp4v-es
+07-29 00:11:36.401 13385 15915 I PlayCore: UID: [10240]  PID: [13385] OnRequestInstallCallback : onRequestInfo
+07-29 00:11:36.402 13385 13385 D ContentValues: No Update available
+07-29 00:11:36.402 13385 15969 I PlayCore: UID: [10240]  PID: [13385] AppUpdateService : Unbind from service.
+07-29 00:11:36.412 13385 16120 D productList: ife_time_in_app_purchase_dual_space
+07-29 00:11:36.412 13385 16120 D productList: ife_time_in_app_purchase_dual_space_dics
+07-29 00:11:36.436 13385 16119 D productList: one_month_subscription_dual_space
+07-29 00:11:36.436 13385 16119 D productList: one_month_subscription_dual_space_disc
+07-29 00:11:36.436 13385 16119 D productList: one_week_subscription_dual_space
+07-29 00:11:36.436 13385 16119 D productList: one_week_subscription_dual_space_disc
+07-29 00:11:36.436 13385 16119 D productList: one_year_subscription_dual_space
+07-29 00:11:36.436 13385 16119 D productList: one_year_subscription_dual_space_dics
+07-29 00:11:36.436 13385 16119 D productList: six_months_subscription_dual_space
+07-29 00:11:36.436 13385 16119 D productList: six_months_subscription_dual_space_dics
+07-29 00:11:36.436 13385 16119 D productList: three_months_sub_dual_space_disc
+07-29 00:11:36.436 13385 16119 D productList: three_months_subscription_dual_space
+07-29 00:11:36.500 13385 16031 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10240; state: ENABLED
+07-29 00:11:36.759 13385 13385 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html:936)
+07-29 00:11:36.762 13385 13385 D BANNER_ID: ca-app-pub-2769622665687343/8564447387
+07-29 00:11:36.763 13385 13385 D BANNERLOVE: e721210ddbf169ca
+07-29 00:11:36.764 13385 13385 D Banner bottom: 6
+07-29 00:11:36.765 13385 13385 D AllFirebaseValue: sixmonthdiscountText ID 50% OFF
+07-29 00:11:36.765 13385 13385 D AllFirebaseValue: oneyeardiscountText ID 40% OFF
+07-29 00:11:36.765 13385 13385 D AllFirebaseValue: lifetimediscountText ID 65% OFF
+07-29 00:11:36.765 13385 13385 D AllFirebaseValue: unknown_install ID true
+07-29 00:11:36.765 13385 13385 D Pro_dialog_control: target_inapp ID 1
+07-29 00:11:36.765 13385 13385 D Pro_dialog_control: continue_btn_text ID Purchase Now
+07-29 00:11:36.765 13385 13385 D Pro_dialog_control: pro_textview_text ID Hurry up, 50% OFF Today Only!
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: AdmobNativeStyleOnOFF ID false
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isNormalNativeON_OFF ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isNormalNative_2_ON_OFF ID false
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isNormalBannerON_OFF ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isNormalInterstitialON_OFF ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isShowingNativeApplovinON_OFF ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isShowingBannerApplovinON_OFF ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: preLoadAdmobNativeOnOff ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: preLoadAdmobBannerOnOff ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: preLoadAdmobInterstitialOnOff ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isShowingInterstitialApplovinON_OFF ID true
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: isShowingInterstitialVungleON_OFF ID false
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: InterstitialCountDownMilliSec ID 0
+07-29 00:11:36.765 13385 13385 D jsonObjectControlInAppDiscount: headingFirstTextDialog ID Please Wait
+07-29 00:11:36.766 13385 13385 D jsonObjectControlInAppDiscount: headingSecondTextDialog ID Loading Ad
+07-29 00:11:36.800 13385 13385 D BANNER_ID: ca-app-pub-2769622665687343/8564447387
+07-29 00:11:36.800 13385 13385 D BANNERLOVE: e721210ddbf169ca
+07-29 00:11:36.800 13385 13385 D Banner bottom: 6
+07-29 00:11:36.801 13385 13385 D AllFirebaseValue: sixmonthdiscountText ID 50% OFF
+07-29 00:11:36.801 13385 13385 D AllFirebaseValue: oneyeardiscountText ID 40% OFF
+07-29 00:11:36.801 13385 13385 D AllFirebaseValue: lifetimediscountText ID 65% OFF
+07-29 00:11:36.801 13385 13385 D AllFirebaseValue: unknown_install ID true
+07-29 00:11:36.801 13385 13385 D Pro_dialog_control: target_inapp ID 1
+07-29 00:11:36.801 13385 13385 D Pro_dialog_control: continue_btn_text ID Purchase Now
+07-29 00:11:36.801 13385 13385 D Pro_dialog_control: pro_textview_text ID Hurry up, 50% OFF Today Only!
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: AdmobNativeStyleOnOFF ID false
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isNormalNativeON_OFF ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isNormalNative_2_ON_OFF ID false
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isNormalBannerON_OFF ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isNormalInterstitialON_OFF ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isShowingNativeApplovinON_OFF ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isShowingBannerApplovinON_OFF ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: preLoadAdmobNativeOnOff ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: preLoadAdmobBannerOnOff ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: preLoadAdmobInterstitialOnOff ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isShowingInterstitialApplovinON_OFF ID true
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: isShowingInterstitialVungleON_OFF ID false
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: InterstitialCountDownMilliSec ID 0
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: headingFirstTextDialog ID Please Wait
+07-29 00:11:36.801 13385 13385 D jsonObjectControlInAppDiscount: headingSecondTextDialog ID Loading Ad
+07-29 00:11:36.818 13385 13385 D FAILED_TO_LOAD: failed
+07-29 00:11:36.842 13385 13385 D DynamitePackage: Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+07-29 00:11:36.853 13385 13385 I Ads     : Use RequestConfiguration.Builder().setTestDeviceIds(Arrays.asList("7FE2832B7125D6878D601B6AD4C74086")) to get test ads on this device.
+07-29 00:11:36.958 13385 15862 E unts.appscloner: No package ID 6a found for resource ID 0x6a0b000f.
+07-29 00:11:36.976 13385 13385 I Ads     : Please set theme of AdActivity to @android:style/Theme.Translucent to enable transparent background interstitial ad.
+07-29 00:11:36.988 13385 13385 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+07-29 00:11:37.003 13385 16182 D nativeloader: Configuring clns-12 for other apk . target_sdk_version=34, uses_libraries=ALL, library_path=, permitted_path=/data:/mnt/expand
+07-29 00:11:37.003 13385 16182 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareapusys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuwarehmp.mtk.so:libmcv_runtime_usdk.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmdl_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpu_runtime_25.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpu_config.mtk.so:libteeservice_client.trustonic.so
+07-29 00:11:37.006 13385 16182 D nativeloader: Load /data/user/0/com.dual.space.parallel.apps.multiaccounts.appscloner/app_pccache/5/CE9FF95CB7410F1D288E2B7356DDAE878F483D98/pcam.jar!/libd79E1FB729E42.so using isolated ns clns-12 (caller=/data/user/0/com.dual.space.parallel.apps.multiaccounts.appscloner/app_pccache/5/CE9FF95CB7410F1D288E2B7356DDAE878F483D98/pcam.jar): ok
+07-29 00:11:37.011 13385 13385 D DynamitePackage: Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+07-29 00:11:37.014 13385 13385 I Ads     : Use RequestConfiguration.Builder().setTestDeviceIds(Arrays.asList("7FE2832B7125D6878D601B6AD4C74086")) to get test ads on this device.
+07-29 00:11:37.030 13385 13385 I Ads     : Please set theme of AdActivity to @android:style/Theme.Translucent to enable transparent background interstitial ad.
+07-29 00:11:37.055 13385 13385 D DynamitePackage: Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+07-29 00:11:37.063 13385 13385 I Ads     : Use RequestConfiguration.Builder().setTestDeviceIds(Arrays.asList("7FE2832B7125D6878D601B6AD4C74086")) to get test ads on this device.
+07-29 00:11:37.087 13385 16178 W Ads     : Not retrying to fetch app settings
+07-29 00:11:37.093 13385 16218 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+07-29 00:11:37.129 13385 15988 W Ads     : Not retrying to fetch app settings
+07-29 00:11:37.137 13385 13385 I Ads     : Please set theme of AdActivity to @android:style/Theme.Translucent to enable transparent background interstitial ad.
+07-29 00:11:37.166 13385 13385 D DynamitePackage: Instantiating com.google.android.gms.ads.ChimeraAdLoaderBuilderCreatorImpl
+07-29 00:11:37.172 13385 13385 I Ads     : Use RequestConfiguration.Builder().setTestDeviceIds(Arrays.asList("7FE2832B7125D6878D601B6AD4C74086")) to get test ads on this device.
+07-29 00:11:37.196 13385 15987 W Ads     : Not retrying to fetch app settings
+07-29 00:11:37.204 13385 13385 I Ads     : Please set theme of AdActivity to @android:style/Theme.Translucent to enable transparent background interstitial ad.
+07-29 00:11:37.230 13385 15997 W Ads     : Not retrying to fetch app settings
+07-29 00:11:37.745 13385 15927 I FA      : Application backgrounded at: timestamp_millis: 1753729895743
+07-29 00:11:39.591 13385 13385 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html:936)
+07-29 00:11:39.851 13385 15990 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : prewarm(com.dual.space.parallel.apps.multiaccounts.appscloner)
+07-29 00:11:39.852 13385 15995 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10240; state: ENABLED
+07-29 00:11:39.858 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : Initiate binding to the service.
+07-29 00:11:39.874 13385 13385 D DynamitePackage: Instantiating com.google.android.gms.ads.ChimeraNativeAdViewDelegateCreatorImpl
+07-29 00:11:39.921 13385 13385 D NATIVE_LOADED: loaded
+07-29 00:11:39.921 13385 13385 E Ads     : JS: Uncaught TypeError: Cannot read properties of null (reading 's') (https://pagead2.googlesyndication.com/omsdk/releases/live/omsdk-v1.js:26)
+07-29 00:11:39.936 13385 13385 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : ServiceConnectionImpl.onServiceConnected(ComponentInfo{com.android.vending/com.google.android.finsky.prewarmservice.PrewarmService})
+07-29 00:11:39.937 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : linkToDeath
+07-29 00:11:41.228 13385 13385 I Choreographer: Skipped 59 frames!  The application may be doing too much work on its main thread.
+07-29 00:11:41.230 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.spdopts.flingmanager.implement.TranFlingManagerImpl@958f533 from com.transsion.hubcore.flingmanager.ITranFlingManager
+07-29 00:11:41.230 13385 13385 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranChoreographerImpl@e0820f0 from com.transsion.hubcore.view.ITranChoreographer
+07-29 00:11:41.230 13385 13385 E TranChoreographerImpl: skippedFrames: 59
+07-29 00:11:41.986 13385 13385 D ContentValues: onAdLoaded.
+07-29 00:11:41.989 13385 13385 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : prewarm(com.dual.space.parallel.apps.multiaccounts.appscloner)
+07-29 00:11:41.990 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : Initiate binding to the service.
+07-29 00:11:41.997 13385 13385 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : ServiceConnectionImpl.onServiceConnected(ComponentInfo{com.android.vending/com.google.android.finsky.prewarmservice.PrewarmService})
+07-29 00:11:41.997 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : linkToDeath
+07-29 00:11:42.016 13385 13385 D ContentValues: Ad was loaded.
+07-29 00:11:42.017 13385 13385 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : prewarm(com.dual.space.parallel.apps.multiaccounts.appscloner)
+07-29 00:11:42.019 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : Initiate binding to the service.
+07-29 00:11:42.024 13385 13385 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : ServiceConnectionImpl.onServiceConnected(ComponentInfo{com.android.vending/com.google.android.finsky.prewarmservice.PrewarmService})
+07-29 00:11:42.024 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : linkToDeath
+07-29 00:11:42.113 13385 13385 W Ads     : GET LOCATION COMPILED
+07-29 00:11:42.306 13385 13385 I ExoPlayerImpl: Init 5af9521 [AndroidXMedia3/1.6.0-alpha01] [Infinix-X6880, Infinix X6880, INFINIX, 34]
+07-29 00:11:42.371 13385 13385 I Ads     : ExoPlayerAdapter initialized.
+07-29 00:11:42.817 13385 16751 I DMCodecAdapterFactory: Creating an asynchronous MediaCodec adapter for track type audio
+07-29 00:11:42.818 13385 16751 D MediaCodec: CreateByComponentName: name c2.android.aac.decoder
+07-29 00:11:42.820 13385 16751 D CCodecBufferChannel: mBufferCountDebug=0 mIsUserLoad=1
+07-29 00:11:42.821 13385 16751 D MediaCodec: [0xb40000787b69bf80] init: CCodec 0xb40000782b59f4d0, CCodecBufferChannel 0xb4000078fb637370
+07-29 00:11:42.821 13385 16764 D MediaCodec: [0xb40000787b69bf80] setState: 1
+07-29 00:11:42.821 13385 16764 D CCodec  : allocate(c2.android.aac.decoder)
+07-29 00:11:42.824 13385 16764 I Codec2Client: Available Codec2 services: "default" "software"
+07-29 00:11:42.826 13385 16764 I CCodec  : setting up 'default' as default (vendor) store
+07-29 00:11:42.898 13385 16764 I CCodec  : Created component [c2.android.aac.decoder]
+07-29 00:11:42.898 13385 16764 D CCodecBufferChannel: [0xb4000078fb637370] setComponent: mName c2.android.aac.decoder#707, mPipelineWatcher 0xb4000078fb637818
+07-29 00:11:42.898 13385 16764 D CCodecBufferChannel: PipelineWatcher debug info [c2.android.aac.decoder#707] enable=0
+07-29 00:11:42.899 13385 16764 D CCodecConfig: read media type: audio/mp4a-latm
+07-29 00:11:42.904 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+07-29 00:11:42.905 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+07-29 00:11:42.905 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+07-29 00:11:42.905 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+07-29 00:11:42.906 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+07-29 00:11:42.906 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+07-29 00:11:42.906 13385 16764 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+07-29 00:11:42.911 13385 16764 I CCodecConfig: query failed after returning 20 values (BAD_INDEX)
+07-29 00:11:42.911 13385 16764 D CCodecConfig: c2 config diff is Dict {
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 coded.aac-packaging.value = 0
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 coded.pl.level = 0
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 coded.pl.profile = 8192
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::i32 coding.drc.album-mode.value = 0
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::float coding.drc.attenuation-factor.value = 1
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::float coding.drc.boost-factor.value = 1
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::i32 coding.drc.compression-mode.value = 3
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::i32 coding.drc.effect-type.value = 3
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::float coding.drc.encoded-level.value = 0.25
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::float coding.drc.reference-level.value = -16
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 8192
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 input.delay.value = 0
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   string input.media-type.value = "audio/mp4a-latm"
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 output.delay.value = 2
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::float output.drc.output-loudness.value = 0.25
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   string output.media-type.value = "audio/raw"
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 raw.channel-mask.value = 0
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 raw.max-channel-count.value = 8
+07-29 00:11:42.911 13385 16764 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+07-29 00:11:42.911 13385 16764 D CCodecConfig: }
+07-29 00:11:42.912 13385 16764 D MediaCodec: [0xb40000787b69bf80] setState: 2
+07-29 00:11:42.917 13385 16764 I MediaCodec: MediaCodec will operate in async mode
+07-29 00:11:42.917 13385 16751 D MediaCodec: [0xb40000787b69bf80] [c2.android.aac.decoder] configure
+07-29 00:11:42.918 13385 16764 D MediaCodec: flushMediametrics
+07-29 00:11:42.918 13385 16764 D MediaCodec: [0xb40000787b69bf80] setState: 3
+07-29 00:11:42.918 13385 16764 D CCodec  : [c2.android.aac.decoder] buffers are bound to CCodec for this session
+07-29 00:11:42.918 13385 16764 D CCodecConfig: no c2 equivalents for log-session-id
+07-29 00:11:42.918 13385 16764 D CCodecConfig: no c2 equivalents for flags
+07-29 00:11:42.921 13385 16764 D CCodecConfig: config failed => CORRUPTED
+07-29 00:11:42.921 13385 16764 W Codec2Client: query -- param skipped: index = 1107298332.
+07-29 00:11:42.922 13385 16764 D CCodec  : client requested max input size 436, which is smaller than what component recommended (8192); overriding with component recommendation.
+07-29 00:11:42.922 13385 16764 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+07-29 00:11:42.922 13385 16764 D CCodec  : encoding statistics level = 0
+07-29 00:11:42.922 13385 16764 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-album-mode = 0
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-boost-level = 127
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-cut-level = 127
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-effect-type = 3
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-encoded-target-level = -1
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-max-output-channel_count = 8
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-target-ref-level = 64
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t bitrate = 64000
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t channel-count = 1
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t channel-mask = 0
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t level = 0
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t max-input-size = 8192
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t max-output-channel-count = 8
+07-29 00:11:42.922 13385 16764 D CCodec  :   string mime = "audio/mp4a-latm"
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t profile = 2
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t sample-rate = 44100
+07-29 00:11:42.922 13385 16764 D CCodec  : }
+07-29 00:11:42.922 13385 16764 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-album-mode = 0
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-boost-level = 127
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-cut-level = 127
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-effect-type = 3
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-drc-output-loudness = -1
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-encoded-target-level = -1
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-max-output-channel_count = 8
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t aac-target-ref-level = 64
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t channel-count = 1
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t channel-mask = 0
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t max-output-channel-count = 8
+07-29 00:11:42.922 13385 16764 D CCodec  :   string mime = "audio/raw"
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t sample-rate = 44100
+07-29 00:11:42.922 13385 16764 D CCodec  :   int32_t android._config-pcm-encoding = 2
+07-29 00:11:42.922 13385 16764 D CCodec  : }
+07-29 00:11:42.922 13385 16764 I CCodecConfig: query failed after returning 20 values (BAD_INDEX)
+07-29 00:11:42.923 13385 16764 D MediaCodec: [0xb40000787b69bf80] setState: 4
+07-29 00:11:42.923 13385 16751 D MediaCodec: keep callback message for reclaim
+07-29 00:11:42.924 13385 16764 D MediaCodec: [0xb40000787b69bf80] setState: 5
+07-29 00:11:42.924 13385 16764 D CCodec  : [video-detector] start
+07-29 00:11:42.932 13385 16764 W Codec2Client: query -- param skipped: index = 1342179345.
+07-29 00:11:42.933 13385 16764 W Codec2Client: query -- param skipped: index = 2415921170.
+07-29 00:11:42.933 13385 16764 W Codec2Client: query -- param skipped: index = 1610614798.
+07-29 00:11:42.933 13385 16764 D C2Store : Using DMABUF Heaps
+07-29 00:11:42.935 13385 16764 D CCodecBufferChannel: [c2.android.aac.decoder#707] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+07-29 00:11:42.941 13385 16764 I CCodecBufferChannel: [c2.android.aac.decoder#707] Created output block pool with allocatorID 16 => poolID 1029 - OK
+07-29 00:11:42.941 13385 16764 D CCodecBufferChannel: [c2.android.aac.decoder#707] Configured output block pool ids 1029 => OK
+07-29 00:11:42.941 13385 16764 D CCodecBufferChannel: [0xb4000078fb637370] [c2.android.aac.decoder#707] start: output->outputDelay 2, output->numSlots 6
+07-29 00:11:42.941 13385 16764 D CCodecBuffers: [c2.android.aac.decoder#707:1D-Output.Impl[N]] converted 0 buffers to array mode of 6
+07-29 00:11:42.944 13385 16764 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm
+07-29 00:11:42.946 13385 16764 D MediaCodec: [0xb40000787b69bf80] setState: 6
+07-29 00:11:42.948 13385 16780 D libMEOW : meow new tls: 0xb40000786b6ce190
+07-29 00:11:42.949 13385 16780 D libMEOW : applied 1 plugins for [com.dual.space.parallel.apps.multiaccounts.appscloner]:
+07-29 00:11:42.949 13385 16780 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0xb40000794b550820
+07-29 00:11:42.949 13385 16780 D libMEOW : rebuild call chain: 0xb40000786b6de1a0
+07-29 00:11:42.970 13385 16780 D BufferQueueConsumer: [](id:344900000000,api:0,p:-1,c:13385) connect: controlledByApp=true
+07-29 00:11:42.973 13385 16780 E FBI     : fbcNotifyBufferUX is NULL: undefined symbol: fbcNotifyBufferUX
+07-29 00:11:42.975 13385 16751 I DMCodecAdapterFactory: Creating an asynchronous MediaCodec adapter for track type video
+07-29 00:11:42.976 13385 16751 D MediaCodec: CreateByComponentName: name c2.mtk.avc.decoder
+07-29 00:11:42.977 13385 16751 D CCodecBufferChannel: mBufferCountDebug=0 mIsUserLoad=1
+07-29 00:11:42.978 13385 16751 D MediaCodec: [0xb40000787b6a12f0] init: CCodec 0xb40000782b5a27b0, CCodecBufferChannel 0xb4000078fb63da70
+07-29 00:11:42.978 13385 16782 D MediaCodec: [0xb40000787b6a12f0] setState: 1
+07-29 00:11:42.980 13385 16783 D CCodec  : allocate(c2.mtk.avc.decoder)
+07-29 00:11:42.982 13385 16783 I CCodec  : setting up 'default' as default (vendor) store
+07-29 00:11:42.989 13385 16783 I CCodec  : Created component [c2.mtk.avc.decoder]
+07-29 00:11:42.989 13385 16783 D CCodecBufferChannel: [0xb4000078fb63da70] setComponent: mName c2.mtk.avc.decoder#237, mPipelineWatcher 0xb4000078fb63df18
+07-29 00:11:42.989 13385 16783 D CCodecBufferChannel: PipelineWatcher debug info [c2.mtk.avc.decoder#237] enable=0
+07-29 00:11:42.990 13385 16783 D CCodecConfig: read media type: video/avc
+07-29 00:11:42.993 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+07-29 00:11:42.994 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+07-29 00:11:42.994 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+07-29 00:11:42.995 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+07-29 00:11:42.995 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+07-29 00:11:42.995 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+07-29 00:11:42.995 13385 16783 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+07-29 00:11:42.999 13385 16783 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+07-29 00:11:43.002 13385 16783 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+07-29 00:11:43.002 13385 16783 D CCodecConfig: ignoring local param raw.crop (0xd2001801) as it is already supported
+07-29 00:11:43.002 13385 16783 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+07-29 00:11:43.002 13385 16783 D CCodecConfig: ignoring local param raw.hdr-static-info (0xd200180a) as it is already supported
+07-29 00:11:43.003 13385 16783 I CCodecConfig: query failed after returning 17 values (BAD_INDEX)
+07-29 00:11:43.004 13385 16783 D CCodecConfig: c2 config diff is Dict {
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::i32 algo.priority.value = 1
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::float algo.rate.value = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::float coded.frame-rate.value = 30
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 coded.pl.level = 20495
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 default.color.matrix = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 default.color.primaries = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 default.color.range = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 default.color.transfer = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 2097152
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 input.delay.value = 4
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   string input.media-type.value = "video/avc"
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 output.delay.value = 12
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   string output.media-type.value = "video/raw"
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.color.range = 2
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.crop.height = 239
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.crop.left = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.crop.top = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::u32 raw.crop.width = 319
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::float raw.hdr-static-info.mastering.blue.x = 0
+07-29 00:11:43.004 13385 16783 D CCodecConfig:   c2::float raw.hdr-s
+07-29 00:11:43.004 13385 16783 W ColorUtils: expected specified color aspects (2:0:0:0)
+07-29 00:11:43.004 13385 16782 D MediaCodec: [0xb40000787b6a12f0] setState: 2
+07-29 00:11:43.008 13385 16782 I MediaCodec: MediaCodec will operate in async mode
+07-29 00:11:43.008 13385 16751 D MediaCodec: [0xb40000787b6a12f0] [c2.mtk.avc.decoder] configure
+07-29 00:11:43.008 13385 16782 D MediaCodec: flushMediametrics
+07-29 00:11:43.008 13385 16782 D MediaCodec: [0xb40000787b6a12f0] [c2.mtk.avc.decoder] connectToSurface: surface 0xb4000079bb5b6180, mSurface 0x0
+07-29 00:11:43.008 13385 16782 D SurfaceUtils: connecting to surface 0xb4000079bb5b6190, reason connectToSurface
+07-29 00:11:43.009 13385 16782 I MediaCodec: [c2.mtk.avc.decoder] setting surface generation to 13706241
+07-29 00:11:43.009 13385 16782 D SurfaceUtils: disconnecting from surface 0xb4000079bb5b6190, reason connectToSurface(reconnect)
+07-29 00:11:43.009 13385 16782 D SurfaceUtils: connecting to surface 0xb4000079bb5b6190, reason connectToSurface(reconnect)
+07-29 00:11:43.009 13385 16782 D MediaCodec: [0xb40000787b6a12f0] setState: 3
+07-29 00:11:43.009 13385 16782 D MediaCodec: [c2.mtk.avc.decoder] config set c2 sleep timeout 500 kC2SleepTimeoutMs=500
+07-29 00:11:43.009 13385 16783 D CCodec  : [c2.mtk.avc.decoder] buffers are bound to CCodec for this session
+07-29 00:11:43.009 13385 16783 D CCodecConfig: no c2 equivalents for csd-1
+07-29 00:11:43.009 13385 16783 D CCodecConfig: no c2 equivalents for log-session-id
+07-29 00:11:43.010 13385 16783 D CCodecConfig: no c2 equivalents for native-window
+07-29 00:11:43.010 13385 16783 D CCodecConfig: no c2 equivalents for flags
+07-29 00:11:43.011 13385 16783 D CCodecConfig: c2 config diff is   c2::i32 algo.priority.value = 0
+07-29 00:11:43.011 13385 16783 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 2094080
+07-29 00:11:43.011 13385 16783 D CCodecConfig:   c2::u32 raw.max-size.height = 640
+07-29 00:11:43.011 13385 16783 D CCodecConfig:   c2::u32 raw.max-size.width = 360
+07-29 00:11:43.011 13385 16783 D CCodecConfig:   c2::u32 raw.pixel-format.value = 34
+07-29 00:11:43.011 13385 16783 D CCodecConfig:   c2::u32 raw.size.height = 640
+07-29 00:11:43.011 13385 16783 D CCodecConfig:   c2::u32 raw.size.width = 360
+07-29 00:11:43.012 13385 16783 W Codec2Client: query -- param skipped: index = 1107298332.
+07-29 00:11:43.012 13385 16783 D CCodec  : client requested max input size 63576, which is smaller than what component recommended (2094080); overriding with component recommendation.
+07-29 00:11:43.012 13385 16783 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+07-29 00:11:43.012 13385 16783 D CCodec  : encoding statistics level = 0
+07-29 00:11:43.012 13385 16783 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+07-29 00:11:43.012 13385 16783 D CCodec  :   string mime = "video/avc"
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t width = 360
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t profile = 65536
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t priority = 0
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t frame-rate = 30
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t height = 640
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t level = 32768
+07-29 00:11:43.012 13385 16783 D CCodec  :   int32_t max-input-size = 2094080
+07-29 00:11:43.012 13385 16783 D CCodec  :   Rect crop(0, 0, 318, 238)
+07-29 00:11:43.012 13385 16783 D CCodec  : }
+07-29 00:11:43.013 13385 16783 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t android._color-format = 2130708361
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t android._video-scaling = 1
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t sar-width = 1
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t color-standard = 4
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t color-range = 2
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t color-transfer = 3
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t android._dataspace = 259
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t width = 360
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t rotation-degrees = 0
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t sar-height = 1
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t max-width = 360
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t max-height = 640
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t priority = 0
+07-29 00:11:43.013 13385 16783 D CCodec  :   string mime = "video/raw"
+07-29 00:11:43.013 13385 16783 D CCodec  :   Rect crop(0, 0, 318, 238)
+07-29 00:11:43.013 13385 16783 D CCodec  :   Buffer hdr-static-info = {
+07-29 00:11:43.013 13385 16783 D CCodec  :     00000000:  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  ................
+07-29 00:11:43.013 13385 16783 D CCodec  :     00000010:  00 00 00 00 00 00 00 00  00                       .........
+07-29 00:11:43.013 13385 16783 D CCodec  :   }
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t frame-rate = 30
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t height = 640
+07-29 00:11:43.013 13385 16783 D CCodec  :   int32_t color-format = 2130708361
+07-29 00:11:43.013 13385 16783 D CCodec  : }
+07-29 00:11:43.013 13385 16783 I CCodecConfig: query failed after returning 17 values (BAD_INDEX)
+07-29 00:11:43.013 13385 16782 D MediaCodec: [0xb40000787b6a12f0] setState: 4
+07-29 00:11:43.014 13385 16751 D MediaCodec: keep callback message for reclaim
+07-29 00:11:43.014 13385 16782 D MediaCodec: [0xb40000787b6a12f0] setState: 5
+07-29 00:11:43.014 13385 16783 D CCodec  : [video-detector] start
+07-29 00:11:43.017 13385 16783 W Codec2Client: query -- param skipped: index = 1342179345.
+07-29 00:11:43.017 13385 16783 W Codec2Client: query -- param skipped: index = 2415921170.
+07-29 00:11:43.017 13385 16783 W Codec2Client: query -- param skipped: index = 1610614798.
+07-29 00:11:43.018 13385 16783 D CCodecBufferChannel: [c2.mtk.avc.decoder#237] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+07-29 00:11:43.018 13385 16783 D CCodecBufferChannel: [c2.mtk.avc.decoder#237] Query output surface allocator returned 0 params => BAD_INDEX (6)
+07-29 00:11:43.019 13385 16783 I CCodecBufferChannel: [c2.mtk.avc.decoder#237] Created output block pool with allocatorID 18 => poolID 990 - OK
+07-29 00:11:43.020 13385 16783 D CCodecBufferChannel: [c2.mtk.avc.decoder#237] Configured output block pool ids 990 => OK
+07-29 00:11:43.020 13385 16783 D CCodecBufferChannel: [0xb4000078fb63da70] [c2.mtk.avc.decoder#237] start: output->outputDelay 12, output->numSlots 16
+07-29 00:11:43.020 13385 16783 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+07-29 00:11:43.020 13385 16783 D Codec2Client: setOutputSurface -- generation=13706241 consumer usage=0x900
+07-29 00:11:43.028 13385 16783 D Codec2Client: Surface configure completed
+07-29 00:11:43.035 13385 16782 D MediaCodec: [0xb40000787b6a12f0] setState: 6
+07-29 00:11:43.056 13385 16764 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-mask.value = 4
+07-29 00:11:43.057 13385 16764 D CCodecBuffers: [c2.android.aac.decoder#707:Output[N]] popFromStashAndRegister: at 1000000000000us, output format changed to AMessage(what = 0x00000000) = {
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-drc-album-mode = 0
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-drc-boost-level = 127
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-drc-cut-level = 127
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-drc-effect-type = 3
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-drc-output-loudness = -1
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-encoded-target-level = -1
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-max-output-channel_count = 8
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t aac-target-ref-level = 64
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t channel-count = 1
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t channel-mask = 4
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t max-output-channel-count = 8
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   string mime = "audio/raw"
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t sample-rate = 44100
+07-29 00:11:43.057 13385 16764 D CCodecBuffers:   int32_t android._config-pcm-encoding = 2
+07-29 00:11:43.057 13385 16764 D CCodecBuffers: }
+07-29 00:11:43.062 13385 16783 D CCodecBufferChannel: [c2.mtk.avc.decoder#237] flushed work; ignored.
+07-29 00:11:43.062 13385 16783 D CCodecBufferChannel: [c2.mtk.avc.decoder#237] Discard frames from previous generation.
+07-29 00:11:43.062 13385 16783 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+07-29 00:11:43.062 13385 16783 D CCodecBufferChannel: [c2.mtk.avc.decoder#237] flushed work not feedInput.
+07-29 00:11:43.064 13385 16751 D AudioTrack: INSP: type=audio,case=1,set=0xb4000078fb63c0b0,stream_type=-1,sample_rate=44100,format=0x1,channel_mask=0x1,frame_count=11025,flags=0x0,notification_frames=0,session_id=15993,transfer_type=3,uid=10240,pid=13385
+07-29 00:11:43.064 13385 16751 D AudioTrack: INSP: type=audio,case=1,attributes=1,content_type=0,usage=1,source=-1,flags=0xa00
+07-29 00:11:43.070 13385 16783 D CCodecConfig: c2 config diff is   c2::u32 output.delay.value = 25
+07-29 00:11:43.070 13385 16783 D Codec2-OutputBufferQueue: set max dequeue count 32 from update
+07-29 00:11:43.077 13385 16751 D AudioTrack: createTrack_l(3619): 0xb4000078fb63c0b0, mCblk = 0x7808c67000, mLatency = 335, mAfLatency = 85, frameCount = 11025, mSampleRate = 44100, mFlags = 0x8, mReqFrameCount = 11025, mNotificationFramesAct = 3675
+07-29 00:11:43.083 13385 16751 D AudioTrack: setVolume(3619): 0xb4000078fb63c0b0, left = 1.000000, right = 1.000000
+07-29 00:11:43.109 13385 16764 D PipelineWatcher: [0xb4000078fb637818] pipelineFull: too many frames in pipeline (6)
+07-29 00:11:43.109 13385 16768 D PipelineWatcher: [0xb4000078fb637818] pipelineFull: too many frames in pipeline (6)
+07-29 00:11:43.113 13385 16783 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 640
+07-29 00:11:43.113 13385 16783 D CCodecConfig:   c2::u32 raw.crop.width = 360
+07-29 00:11:43.113 13385 16783 D CCodecConfig:   c2::u32 raw.pixel-format.value = 842094169
+07-29 00:11:43.114 13385 16783 D CCodecBuffers: [c2.mtk.avc.decoder#237:2D-Output] popFromStashAndRegister: at 1000000000000us, output format changed to AMessage(what = 0x00000000) = {
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t android._color-format = 2135033992
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t android._video-scaling = 1
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t sar-width = 1
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t color-standard = 4
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t color-range = 2
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t color-transfer = 3
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t android._dataspace = 259
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t width = 360
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t rotation-degrees = 0
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t sar-height = 1
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t max-width = 360
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t max-height = 640
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t priority = 0
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   string mime = "video/raw"
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   Rect crop(0, 0, 359, 639)
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   Buffer hdr-static-info = {
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:     00000000:  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  ................
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:     00000010:  00 00 00 00 00 00 00 00  00                       .........
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   }
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t frame-rate = 30
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t height = 640
+07-29 00:11:43.114 13385 16783 D CCodecBuffers:   int32_t color-format = 2130708361
+07-29 00:11:43.114 13385 16783 D CCodecBuffers: }
+07-29 00:11:43.119 13385 16764 D PipelineWatcher: [0xb4000078fb637818] pipelineFull: too many frames in pipeline (6)
+07-29 00:11:43.198 13385 13385 D ContentValues: Ad was loaded.
+07-29 00:11:43.295 13385 15843 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.google.android.play.core.appupdate.internal.zzp
+07-29 00:11:43.295 13385 15843 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+07-29 00:11:47.938 13385 16767 D BufferPoolAccessor2.0: bufferpool2 0xb40000782b5a3808 : 5(40960 size) total buffers - 0(0 size) used buffers - 19/25 (recycle/alloc) - 6/25 (fetch/transfer)
+07-29 00:11:47.939 13385 16767 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+07-29 00:11:48.940 13385 16767 D BufferPoolAccessor2.0: bufferpool2 0xb40000782b5a53c8 : 9(18846720 size) total buffers - 8(16752640 size) used buffers - 27/36 (recycle/alloc) - 9/36 (fetch/transfer)
+07-29 00:11:48.941 13385 16767 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+07-29 00:11:50.991 13385 16939 E FilePhenotypeFlags: Config package com.google.android.gms.clearcut_client#com.dual.space.parallel.apps.multiaccounts.appscloner cannot use FILE backing without declarative registration. See go/phenotype-android-integration#phenotype for more information. This will lead to stale flags.
+07-29 00:11:50.997 13385 16939 E FilePhenotypeFlags: Config package com.google.android.gms.clearcut_client#com.dual.space.parallel.apps.multiaccounts.appscloner cannot use FILE backing without declarative registration. See go/phenotype-android-integration#phenotype for more information. This will lead to stale flags.
+07-29 00:18:24.979 13385 15915 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : detach
+07-29 00:18:24.980 13385 16646 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : Unbind from service.
+07-29 00:18:26.924 13385 15915 I PlayCore: UID: [10240]  PID: [13385] PrewarmService : detach
+07-29 00:18:26.925 13385 166
